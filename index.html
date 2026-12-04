@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueces del Valle de Parras Web | Compra y Venta de Nuez</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <section class="hero-banner">
+        <div class="contenido-derecho">
+
+            <!-- Nombre real del letrero + Web -->
+            <div class="encabezado-texto">
+                <h1>Nueces del Valle de Parras Web</h1>
+                <p class="subtitulo">Compra y venta de nuez limpia y seca</p>
+            </div>
+
+            <!-- Horario y botones (Contacto principal con la dueña) -->
+            <div class="tarjeta-info">
+                <div class="horario">
+                    <span class="icono-reloj">🕒</span>
+                    <div>
+                        <strong>Horario de atención</strong>
+                        <p>Lunes a Sábado: 9:00 AM a 6:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="grupo-botones">
+                    <a href="https://wa.me/528421013322?text=Hola,%20quisiera%20consultar%20el%20precio%20de%20la%20nuez%20hoy"
+                        target="_blank" class="btn btn-whatsapp">
+                        💬 WhatsApp Dueña
+                    </a>
+
+                    <a href="#productos" class="btn btn-productos">
+                        🌰 Ver Productos
+                    </a>
+                </div>
+            </div>
+
+            <!-- Código QR (Contacto secundario contigo por si la dueña no contesta) -->
+            <div class="contenedor-qr">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https%3A%2F%2Fwa.me%2F528712428021%3Ftext%3DHola%2C%2520quisiera%2520consultar%2520el%2520precio%2520de%2520la%2520nuez%2520hoy"
+                    alt="Código QR WhatsApp Alterno">
+                <div class="texto-qr">
+                    <p><strong>¿No contestan? Escanea el QR</strong></p>
+                    <small>Contacto directo de atención auxiliar: <a
+                            href="https://wa.me/528712428021?text=Hola,%20quisiera%20consultar%20el%20precio%20de%20la%20nuez%20hoy"
+                            target="_blank">871 242 8021</a></small>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Apartado de productos -->
+    <section id="productos" class="seccion-productos">
+        <div class="contenedor">
+            <h2>Nuestros Productos</h2>
+            <p class="subtitulo">Ofrecemos nuez de la mejor calidad, limpia y seleccionada directamente de Parras.
+                ¡Pregunta por el precio del día!</p>
+
+            <div class="grid-productos">
+                <!-- Tarjeta 1: Nuez Entera -->
+                <div class="tarjeta-producto">
+                    <div class="imagen-contenedor">
+                        <img src="imagenNuez1.webp"
+                            data-exts='["imagenNuez1.jpeg","imagenNuez1.png","imagenNuez1.webp","imagenNuez1.jpg.jpeg","imagenNuez1"]'
+                            onerror="probarExtension(this)" alt="Nuez Pecana Entera y Pelada">
+                    </div>
+                    <div class="producto-detalle">
+                        <h3>Nuez Entera (Corazón)</h3>
+                        <p>Nuez pecana en mitades (corazón entero) de excelente tamaño, color claro y sabor natural.
+                            Cuidadosamente seleccionada y lista para consumo directo o repostería fina.</p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Pedacería de Nuez -->
+                <div class="tarjeta-producto">
+                    <div class="imagen-contenedor">
+                        <img src="imagenNuez2.webp"
+                            data-exts='["imagenNuez2.jpeg","imagenNuez2.png","imagenNuez2.webp","imagenNuez2.jpg.jpeg","imagenNuez2"]'
+                            onerror="probarExtension(this)" alt="Pedacería de Nuez Pecana">
+                    </div>
+                    <div class="producto-detalle">
+                        <h3>Pedacería de Nuez</h3>
+                        <p>Granillo y trozos de nuez pecana de primera calidad, ideal para panadería, helados,
+                            repostería o para complementar tus platillos diarios con todo el sabor de Parras.</p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Nuez Garampiñada -->
+                <div class="tarjeta-producto">
+                    <div class="imagen-contenedor">
+                        <img src="imagenNuez3.webp"
+                            data-exts='["imagenNuez3.jpeg","imagenNuez3.png","imagenNuez3.webp","imagenNuez3.jpg.jpeg","imagenNuez3"]'
+                            onerror="probarExtension(this)" alt="Nuez Garampiñada con Ajonjolí">
+                    </div>
+                    <div class="producto-detalle">
+                        <h3>Nuez Garampiñada</h3>
+                        <p>Nuestras tradicionales nueces caramelizadas, elaboradas artesanalmente con azúcar, vainilla y
+                            un toque crujiente de ajonjolí. El dulce típico perfecto para regalar o disfrutar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ubicación con Google Maps -->
+    <section id="ubicacion" class="seccion-mapa">
+        <div class="mapa-contenedor">
+            <h2>📍 Nuestra Ubicación</h2>
+            <p class="direccion">Calle Francisco I. Madero #60 - 62, Zona Centro, Parras de la Fuente, Coahuila.</p>
+
+            <div class="mapa-frame">
+                <iframe
+                    src="https://maps.google.com/maps?q=Francisco%20I.%20Madero%2060,%20Zona%20Centro,%20Parras%20de%20la%20Fuente,%20Coahuila&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Francisco+I.+Madero+60,+Parras+de+la+Fuente,+Coahuila"
+                target="_blank" class="btn btn-maps">
+                🗺️ Cómo llegar en Google Maps
+            </a>
+        </div>
+    </section>
+
+    <script>
+        function probarExtension(img) {
+            const lista = JSON.parse(img.getAttribute('data-exts') || '[]');
+            const idx = parseInt(img.getAttribute('data-idx') || '0', 10);
+            if (idx < lista.length) {
+                img.setAttribute('data-idx', idx + 1);
+                img.src = lista[idx];
+            } else {
+                img.onerror = null;
+            }
+        }
+    </script>
+
+</body>
+
+</html>

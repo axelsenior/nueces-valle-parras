@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #faf6f0;
+    color: #3b2312;
+    overflow-x: hidden;
+}
+
+/* =========================================
+   SECCIÓN PRINCIPAL (HERO BANNER)
+   ========================================= */
+.hero-banner {
+    min-height: 100vh;
+    width: 100%;
+    /* Degradado sutil a la derecha para que las tarjetas siempre resalten sin importar la pantalla */
+    background-image:
+        linear-gradient(to right, rgba(25, 14, 7, 0.25) 0%, rgba(25, 14, 7, 0.72) 55%, rgba(25, 14, 7, 0.85) 100%),
+        url('fondo-nogalera.jpg.jpeg'),
+        url('fondo-nogalera.jpg');
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 2.5rem 6%;
+}
+
+.contenido-derecho {
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    z-index: 2;
+}
+
+/* Título y subtítulo principal */
+.encabezado-texto {
+    background-color: rgba(59, 35, 18, 0.92);
+    color: #ffffff;
+    padding: 1.5rem 1.8rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.encabezado-texto h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 0.4rem;
+}
+
+.encabezado-texto .subtitulo {
+    font-size: 1.05rem;
+    color: #f3e5d8;
+}
+
+/* Tarjeta clara para horario y botones */
+.tarjeta-info {
+    background-color: rgba(246, 239, 230, 0.96);
+    padding: 1.5rem 1.8rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.horario {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    color: #3b2312;
+    margin-bottom: 1.3rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #d8c8b8;
+}
+
+.icono-reloj {
+    font-size: 1.8rem;
+}
+
+.horario strong {
+    display: block;
+    font-size: 1rem;
+}
+
+.horario p {
+    font-size: 0.95rem;
+    color: #5c3a21;
+    font-weight: 600;
+}
+
+/* Botones estilo píldora */
+.grupo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+}
+
+.btn {
+    flex: 1 1 170px;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.85rem 1.2rem;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: transform 0.2s, opacity 0.2s;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+.btn-whatsapp {
+    background-color: #2e7d32;
+    color: #ffffff;
+}
+
+.btn-productos {
+    background-color: #8b5a2b;
+    color: #ffffff;
+}
+
+/* Sección del QR */
+.contenedor-qr {
+    background-color: rgba(255, 255, 255, 0.96);
+    padding: 1rem 1.4rem;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.contenedor-qr img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.texto-qr {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.texto-qr p {
+    color: #3b2312;
+    font-size: 0.95rem;
+}
+
+.texto-qr small {
+    color: #5c3a21;
+    font-size: 0.85rem;
+    line-height: 1.3;
+}
+
+.texto-qr a {
+    color: #2e7d32;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* =========================================
+   APARTADO DE PRODUCTOS
+   ========================================= */
+.seccion-productos {
+    background-color: #f7ede2;
+    padding: 4.5rem 6%;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.seccion-productos h2 {
+    color: #3b2312;
+    font-size: 2.1rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.seccion-productos .subtitulo {
+    color: #5c3a21;
+    font-size: 1.05rem;
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 2.8rem;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.tarjeta-producto {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 26px rgba(59, 35, 18, 0.16);
+}
+
+.imagen-contenedor {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background-color: #e6d5c3;
+}
+
+.imagen-contenedor img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.producto-detalle {
+    padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.producto-detalle h3 {
+    color: #3b2312;
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+}
+
+.producto-detalle p {
+    color: #5c4b3b;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.4rem;
+}
+
+.btn-cotizar {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background-color: #8b5a2b;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.85rem;
+    border-radius: 10px;
+    transition: background 0.25s ease;
+}
+
+.btn-cotizar:hover {
+    background-color: #5c3a21;
+}
+
+/* =========================================
+   SECCIÓN DE UBICACIÓN / GOOGLE MAPS
+   ========================================= */
+.seccion-mapa {
+    background-color: #faf6f0;
+    padding: 4.5rem 6%;
+    text-align: center;
+}
+
+.mapa-contenedor {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.mapa-contenedor h2 {
+    color: #3b2312;
+    font-size: 1.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.direccion {
+    color: #5c3a21;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.mapa-frame {
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+    border: 2px solid #e6d5c3;
+}
+
+.btn-maps {
+    display: inline-block;
+    background-color: #3b2312;
+    color: #ffffff;
+    padding: 0.9rem 1.8rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-maps:hover {
+    background-color: #5c3a21;
+}
+
+/* =========================================
+   ADAPTABILIDAD PARA CELULARES Y TABLETS
+   ========================================= */
+@media (max-width: 850px) {
+    .hero-banner {
+        justify-content: center;
+        background-position: center center;
+        background-image:
+            linear-gradient(rgba(25, 14, 7, 0.72), rgba(25, 14, 7, 0.82)),
+            url('fondo-nogalera.jpg.jpeg'),
+            url('fondo-nogalera.jpg');
+        padding: 2rem 1.2rem;
+    }
+
+    .contenido-derecho {
+        max-width: 100%;
+    }
+
+    .encabezado-texto h1 {
+        font-size: 1.65rem;
+    }
+
+    .contenedor-qr {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .seccion-productos,
+    .seccion-mapa {
+        padding: 3rem 1.2rem;
+    }
+
+    .mapa-contenedor {
+        padding: 1.4rem;
+    }
+}
